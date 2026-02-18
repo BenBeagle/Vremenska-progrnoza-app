@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weather Forecast App</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <h1>Weather Forecast App</h1>
+
+  <div id="search-container">
+    <input type="text" id="search-input" placeholder="Search location..." autocomplete="off" />
+    <div id="results"></div>
+  </div>
+
+  <div id="selected-location" style="display:none;">
+    <span id="location-name"></span>
+    <button id="remove-location">Remove</button>
+  </div>
+
+  <div id="forecast-options" style="display:none;">
+    <button data-days="1" class="active">1 Day</button>
+    <button data-days="5">5 Days</button>
+  </div>
+
+  <div id="forecast"></div>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/forecast.js"></script>
+  <script type="module" src="js/search.js"></script>
+  <script type="module" src="js/storage.js"></script>
+</body>
+</html>
